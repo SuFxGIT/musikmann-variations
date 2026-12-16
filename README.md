@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/gallery.jpg" alt="The seven Musikmann templates" width="900">
+  <img src="docs/gallery.jpg" alt="The eight Musikmann templates" width="900">
 </p>
 
 ## Templates
@@ -20,8 +20,9 @@
 | **Musikmann Black Collections** | Collections | Musikmann Collections with the black frame |
 | **Musikmann No Border** | Movies, shows, seasons | Musikmann without the frame: the art runs to the edges |
 | **Musikmann No Border Collections** | Collections | Musikmann Collections without the frame |
+| **Musikmann Box Collections** | Collections | A drawn wall of poster slots in place of the art, with the collection's logo in a framed box in the middle (the art fills the box when there's no logo) |
 
-All seven are design only: no years, ratings or title counts on the art. Musikmann is the
+All eight are design only: no years, ratings or title counts on the art. Musikmann is the
 original template by PosterApp, moved here from the default templates; the others are
 variations of it.
 
