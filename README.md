@@ -13,10 +13,10 @@
 
 | Template | For | What it draws |
 |---|---|---|
-| **Musikmann** | Movies, shows | White frame, the title in bold capitals at the bottom, and the logo in the middle when Add logo is on |
-| **Musikmann Collections** | Collections | The collection name in bold capitals with COLLECTION under it |
-| **Musikmann Logo** | Movies, shows | The logo on the black band in place of the title (the title comes back when there is no logo) |
-| **Musikmann Black** | Movies, shows | Musikmann with a black frame that runs into the black band |
+| **Musikmann** | Movies, shows, seasons | White frame, the title in bold capitals at the bottom (long titles break onto a smaller second line), SEASON TWO on season posters, and the logo in the middle when Add logo is on |
+| **Musikmann Collections** | Collections | The collection name in bold capitals with COLLECTION under it in spaced capitals; long names grow upward |
+| **Musikmann Logo** | Movies, shows, seasons | The logo on the black band in place of the title (the title comes back when there is no logo) |
+| **Musikmann Black** | Movies, shows, seasons | Musikmann with a black frame that runs into the black band |
 
 All four are design only: no years, ratings or title counts on the art. Musikmann is the
 original template by PosterApp, moved here from the default templates; the others are
