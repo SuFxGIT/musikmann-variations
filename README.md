@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/gallery.jpg" alt="The four Musikmann templates" width="900">
+  <img src="docs/gallery.jpg" alt="The seven Musikmann templates" width="900">
 </p>
 
 ## Templates
@@ -17,8 +17,11 @@
 | **Musikmann Collections** | Collections | The collection name in bold capitals with COLLECTION under it in spaced capitals; long names grow upward |
 | **Musikmann Logo** | Movies, shows, seasons | The logo on the black band in place of the title (the title comes back when there is no logo) |
 | **Musikmann Black** | Movies, shows, seasons | Musikmann with a black frame that runs into the black band |
+| **Musikmann Black Collections** | Collections | Musikmann Collections with the black frame |
+| **Musikmann No Border** | Movies, shows, seasons | Musikmann without the frame: the art runs to the edges |
+| **Musikmann No Border Collections** | Collections | Musikmann Collections without the frame |
 
-All four are design only: no years, ratings or title counts on the art. Musikmann is the
+All seven are design only: no years, ratings or title counts on the art. Musikmann is the
 original template by PosterApp, moved here from the default templates; the others are
 variations of it.
 
