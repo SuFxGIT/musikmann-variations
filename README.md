@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/gallery.jpg" alt="The thirteen Musikmann templates" width="900">
+  <img src="docs/gallery.jpg" alt="The fourteen Musikmann templates" width="900">
 </p>
 
 ## Templates
@@ -23,11 +23,12 @@
 | **Musikmann Spotlight Collections** | Collections | A dark stage with a spotlight on a black panel holding the logo, with a soft reflection under it (the art fills the panel when there's no logo) |
 | **Musikmann Glow Collections** | Collections | Light rays and bokeh tinted with the art's most vivid colour, the logo glowing in the middle with a soft shadow (the art sits there as a card when there's no logo) |
 | **Musikmann Beam Collections** | Collections | Glow's colour idea with a centred spotlight from above instead: a beam with drifting dust, the logo in its pool of light and a spot on the floor (the art sits there as a card when there's no logo) |
+| **Musikmann Overhead Collections** | Collections | A natural, soft light from straight above with no hard edges, falling gently onto the logo, lightly tinted with the art's colour (the art sits there as a card when there's no logo) |
 | **Musikmann Deco Collections** | Collections | A gold art deco double frame with diamond corners and a faint sunburst around the logo, on warm black (the art fills the frame when there's no logo) |
 | **Musikmann Stack Collections** | Collections | The logo on the top case of a small pile of dark cases, like a box set (the art fills the top case when there's no logo) |
 | **Musikmann Blur Collections** | Collections | The art itself, heavily blurred and darkened, with the logo sharp in the middle (the art sits there as a card when there's no logo) |
 
-All thirteen are design only: no years, ratings or title counts on the art. Musikmann is the
+All fourteen are design only: no years, ratings or title counts on the art. Musikmann is the
 original template by PosterApp, moved here from the default templates; the others are
 variations of it.
 
