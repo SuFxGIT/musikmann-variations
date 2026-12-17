@@ -1,7 +1,8 @@
 # Musikmann Glow Pill Collections
 # Musikmann Glow Collections with a COLLECTION pill at the top centre (resources/pill.png):
 # white with black Inter Bold, the exact size and place of the IMDb/Letterboxd ratings bar
-# on movie posters (600x104, fully rounded, 34 px from the top).
+# on movie posters (600x104, fully rounded, 34 px from the top). No COLLECTION label at
+# the bottom: the title sits where it does on Musikmann No Border movie posters.
 # Note: Template ID is determined by the directory name
 
 name: "Musikmann Glow Pill Collections"
@@ -247,7 +248,7 @@ steps:
       - "-gravity"
       - "south"
       - "-geometry"
-      - "+0+{{titleLine2 == '' ? 162 : 211}}"
+      - "+0+127"
       - "-compose"
       - "over"
       - "-composite"
@@ -281,36 +282,7 @@ steps:
       - "-gravity"
       - "south"
       - "-geometry"
-      - "+0+172"
-      - "-compose"
-      - "over"
-      - "-composite"
-
-  - name: "collection-label"
-    args:
-      # COLLECTION: Arimo Regular 34pt, 24px letter spacing, baseline y=1360
-      - "("
-      - "+size"
-      - "-stroke"
-      - "none"
-      - "-strokewidth"
-      - "0"
-      - "-background"
-      - "none"
-      - "-fill"
-      - "white"
-      - "-font"
-      - "{{templateResources}}/fonts/Arimo-Regular.ttf"
-      - "-pointsize"
-      - "34"
-      - "-kerning"
-      - "24"
-      - "label:COLLECTION"
-      - ")"
-      - "-gravity"
-      - "south"
-      - "-geometry"
-      - "+0+131"
+      - "+0+87"
       - "-compose"
       - "over"
       - "-composite"
