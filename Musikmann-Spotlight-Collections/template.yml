@@ -1,24 +1,23 @@
-# Musikmann Box Collections
-# Musikmann No Border Collections on a drawn backdrop instead of the poster
-# art: a wall of poster slots with the collection's logo in an empty framed
-# box in the middle (the art fills the box when there's no logo).
+# Musikmann Spotlight Collections
+# Musikmann collections on a designed backdrop: the logo on a dark card under a
+# soft spotlight, with a faint reflection below.
 # Note: Template ID is determined by the directory name
 
-name: "Musikmann Box Collections"
-description: "Musikmann collections on a drawn wall of poster slots, the logo in a framed box"
+name: "Musikmann Spotlight Collections"
+description: "Musikmann collections: the logo on a dark card under a soft spotlight"
 version: "2.0"
 author: "PosterApp, variations by SuFx"
 
 steps:
   - name: "keep-art"
     args:
-      # The art, for the box when there's no logo
+      # The art, for the logo's place when there's no logo
       - "+write"
       - "mpr:art"
 
   - name: "backdrop"
     args:
-      # Replace the art with the drawn backdrop
+      # Replace the art with the designed backdrop
       - "("
       - "{{templateResources}}/backdrop.png"
       - ")"
@@ -33,20 +32,24 @@ steps:
   - name: "box-art"
     condition: "!hasLogo"
     args:
-      # No logo: the art fills the box (inside the 8px frame)
+      # No logo: the art in the logo's place
       - "("
       - "mpr:art"
       - "-resize"
-      - "624x444^"
+      - "660x460^"
+      - "-background"
+      - "none"
+      - "-compose"
+      - "over"
       - "-gravity"
       - "center"
       - "-extent"
-      - "624x444"
+      - "660x460"
       - ")"
       - "-gravity"
       - "northwest"
       - "-geometry"
-      - "+188+338"
+      - "+170+370"
       - "-compose"
       - "over"
       - "-composite"
@@ -54,16 +57,16 @@ steps:
   - name: "add-logo"
     condition: "hasLogo"
     args:
-      # The logo, centred in the box (box centre y=560)
+      # The logo in the middle
       - "("
       - "{{logoPath}}"
       - "-resize"
-      - "540x330"
+      - "580x330"
       - ")"
       - "-gravity"
       - "center"
       - "-geometry"
-      - "+0-190"
+      - "+0-150"
       - "-compose"
       - "over"
       - "-composite"
