@@ -1,7 +1,7 @@
 # Musikmann Glow Pill Collections
-# Musikmann Glow Collections with a COLLECTION pill at the top centre (resources/pill.png),
-# the same dark pill, size and place as the Kometa overlays on movies and shows
-# (600-wide bars at y 34), so collections are marked like the rest of the library.
+# Musikmann Glow Collections with a COLLECTION pill at the top centre (resources/pill.png):
+# white with black Inter Bold, the exact size and place of the IMDb/Letterboxd ratings bar
+# on movie posters (600x104, fully rounded, 34 px from the top).
 # Note: Template ID is determined by the directory name
 
 name: "Musikmann Glow Pill Collections"

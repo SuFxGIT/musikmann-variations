@@ -22,7 +22,7 @@
 | **Musikmann No Border Collections** | Collections | Musikmann Collections without the frame |
 | **Musikmann Spotlight Collections** | Collections | A dark stage with a spotlight on a black panel holding the logo, with a soft reflection under it (the art fills the panel when there's no logo) |
 | **Musikmann Glow Collections** | Collections | Light rays and bokeh tinted with the art's most vivid colour, the logo glowing in the middle with a soft shadow (the art sits there as a card when there's no logo) |
-| **Musikmann Glow Pill Collections** | Collections | Glow Collections with a dark COLLECTION pill at the top centre, the same pill, size and place as the Kometa overlays on movies and shows |
+| **Musikmann Glow Pill Collections** | Collections | Glow Collections with a white COLLECTION pill at the top centre, the exact size and place of the IMDb/Letterboxd ratings bar on movie posters |
 | **Musikmann Beam Collections** | Collections | Glow's colour idea with a centred spotlight from above instead: a beam with drifting dust, the logo in its pool of light and a spot on the floor (the art sits there as a card when there's no logo) |
 | **Musikmann Overhead Collections** | Collections | A natural, soft light from straight above with no hard edges, falling gently onto the logo, lightly tinted with the art's colour (the art sits there as a card when there's no logo) |
 | **Musikmann Deco Collections** | Collections | A gold art deco double frame with diamond corners and a faint sunburst around the logo, on warm black (the art fills the frame when there's no logo) |
