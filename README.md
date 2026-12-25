@@ -14,6 +14,7 @@
 | Template | For | What it draws |
 |---|---|---|
 | **Musikmann** | Movies, shows, seasons | White frame, the title in bold capitals at the bottom (long titles break onto a smaller second line), SEASON TWO on season posters, and the logo in the middle when Add logo is on |
+| **Musikmann Season** | Seasons | Made for season posters: the white frame and black band, the logo on the band and a white pill under it with SEASON TWO in black, the same pill as Glow Pill Collections |
 | **Musikmann Collections** | Collections | The collection name in bold capitals with COLLECTION under it in spaced capitals; long names grow upward |
 | **Musikmann Logo** | Movies, shows, seasons | The logo on the black band in place of the title (the title comes back when there is no logo) |
 | **Musikmann Black** | Movies, shows, seasons | Musikmann with a black frame that runs into the black band |
@@ -29,7 +30,7 @@
 | **Musikmann Stack Collections** | Collections | The logo on the top case of a small pile of dark cases, like a box set (the art fills the top case when there's no logo) |
 | **Musikmann Blur Collections** | Collections | The art itself, heavily blurred and darkened, with the logo sharp in the middle (the art sits there as a card when there's no logo) |
 
-All fifteen are design only: no years, ratings or title counts on the art. Musikmann is the
+All sixteen are design only: no years, ratings or title counts on the art. Musikmann is the
 original template by PosterApp, moved here from the default templates; the others are
 variations of it.
 
